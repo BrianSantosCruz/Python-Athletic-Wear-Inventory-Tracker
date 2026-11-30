@@ -16,6 +16,7 @@ class AthleticWear:
     """Represents the name and quantity of an athletic product in store."""
 
     def __init__(self, product_name, stock):
+        """Set up a new athletic product with its name and stock count."""
         self.product_name = product_name
         self.stock = stock
         # TODO: add your own parameters (self, plus each attribute you're
@@ -28,20 +29,19 @@ class AthleticWear:
         # "low" means, so decide, and write down the assumption in
         # REFLECTION.md's "Assumptions" section.
         pass
+
 #item1 = AthleticWear("Running Shoes (M)", 48)
 #item2 = AthleticWear("Yoga Mats", 9)
 #item1.stock = 40
 #print(item1.stock, item2.stock)
 
 def read_batch_file(filepath):
-    """
-    Read the batch file at `filepath` and return a list of its lines
+    """Read the batch file at `filepath` and return a list of its lines
     (strings), unchanged. Deciding whether a line is usable happens in
-    validate_line(), not here. Use this docstring as the model for the
-    ones you write below: what the function does, what it takes, and what
-    it returns.
-    """
-    # TODO: implement
+    validate_line(), not here."""
+    with open(filepath, "r") as file:
+        lines = file.readlines()
+        return lines    # TODO: implement
     pass
 
 
@@ -49,6 +49,41 @@ def validate_line(line):
     """TODO: write your own docstring. What makes an ADD, REMOVE, or
     SEARCH line valid? What do you return for a valid line, and what for
     an invalid one?"""
+    cleaned_line = line.strip()
+    if not cleaned_line:
+        return None
+
+    parts = [part.strip() for part in cleaned_line.split(",")]
+    command = parts[0].upper()
+    if command == "ADD":
+        if len(parts) != 4 or not parts[1] or not parts[3]:
+            return None
+        try:
+            quantity = int(parts[2])
+            if quantity < 0:
+                return None
+        except ValueError:
+            return None
+        return ("ADD", parts[1], quantity, parts[3])
+
+    elif command == "REMOVE":
+        if len(parts) != 3 or not parts[1]:
+            return None
+        try:
+            quantity = int(parts[2])
+            if quantity < 0:
+                return None
+        except ValueError:
+            return None
+        return ("REMOVE", parts[1], quantity)
+
+    elif command == "SEARCH":
+        if len(parts) != 2 or not parts[1]:
+            return None
+        return ("SEARCH", parts[1])
+    return None
+
+
     # TODO: implement. One choice worth making on purpose: a quantity can
     # be present but not a number ("five"). Wrap int(quantity) in a
     # try/except ValueError. That asks Python "did this work?" instead

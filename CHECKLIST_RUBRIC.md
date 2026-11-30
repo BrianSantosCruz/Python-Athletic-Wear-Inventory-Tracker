@@ -145,16 +145,16 @@ teams plan their work this way. This project is your first sprint.
 
 ### Day 2: Read and validate lines
 
-- [ ] `read_batch_file` reads your data file and returns a list of lines.
-- [ ] `validate_line` tells a valid `ADD`, `REMOVE`, or `SEARCH` line from
+- [x] `read_batch_file` reads your data file and returns a list of lines.
+- [x] `validate_line` tells a valid `ADD`, `REMOVE`, or `SEARCH` line from
   an invalid one. Test it on 3 to 5 lines you copy from the data file
   before running the whole file.
-- [ ] Use at least one `try`/`except ValueError` for a quantity that isn't
+- [x] Use at least one `try`/`except ValueError` for a quantity that isn't
   a number.
-- [ ] Write a docstring for each function in your own words.
+- [x] Write a docstring for each function in your own words.
   - Common mistake: writing one long function that reads, validates, and
     prints. Keep each function to one job.
-- [ ] Commit: `git commit -m "add batch file parsing and validation"`.
+- [x] Commit: `git commit -m "add batch file parsing and validation"`.
 
 ### Day 3: Process the real file and handle edge cases
 
