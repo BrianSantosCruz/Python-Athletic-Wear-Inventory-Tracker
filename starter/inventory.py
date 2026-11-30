@@ -36,9 +36,7 @@ class AthleticWear:
 #print(item1.stock, item2.stock)
 
 def read_batch_file(filepath):
-    """Read the batch file at `filepath` and return a list of its lines
-    (strings), unchanged. Deciding whether a line is usable happens in
-    validate_line(), not here."""
+    """Opens the batch file and returns its lines unchanged as a list of raw strings."""
     with open(filepath, "r") as file:
         lines = file.readlines()
         return lines    # TODO: implement
@@ -46,9 +44,7 @@ def read_batch_file(filepath):
 
 
 def validate_line(line):
-    """TODO: write your own docstring. What makes an ADD, REMOVE, or
-    SEARCH line valid? What do you return for a valid line, and what for
-    an invalid one?"""
+    """Returns a tuple of command values if valid, or None if the line is blank or invalid."""
     cleaned_line = line.strip()
     if not cleaned_line:
         return None
