@@ -12,11 +12,11 @@ The script of this application reads the transaction file line by line, and sati
 
 # Findings
 
-My test runs showed that there were a total of 160 lines skipped. 9 were skipped due to blank lines (no data in a line), invalid formatting (such as periods to split data instead of commas), and invalid quantities (such as text instead of numbers). The other 151 lines that were skipped were because a REMOVE command attempted to get rid of a product that was not found in the inventory. Any product with less than 10 available were listed as low in stock, such as yoga mats (9 remaining), soccer balls (2 remaining), and basketballs (6 remaining).
+My test runs showed that there were a total of 23 lines skipped, whether it be due to blank lines (no data in a line), invalid formatting (such as periods to split data instead of commas), invalid quantities (such as text instead of numbers), impossible REMOVE requests (a REMOVE command attempted to get rid of a product that was not found in the inventory). Any product with less than 10 available were listed as low in stock, such as yoga mats (9 remaining), soccer balls (2 remaining), and basketballs (6 remaining).
 
 # Key Decisions
 
-My **AthleticWear** class stored the attributes **product_name**, **stock**, and **category**. These three were selected because they satisfy your request - they provide basic information that is needed at the cash register - the name of the product, the amount that is available, and the category that it is stored under to make labeling easier. My main assumption was that low stock is under 10 products. I stored AthleticWear objects in a Python list, and the **find_item** goes through each item one by one (linear scan) with **O(n)**.
+My **AthleticWear** class stored the attributes **product_name**, **stock**, and **category**. These three were selected because they satisfy your request - they provide basic information that is needed at the cash register - the name of the product, the amount that is available, and the category that it is stored under to make labeling easier. My main assumption was that low stock is under 10 products. After all of the ADD and REMOVE commands, there were 2 low stock items - athletic shorts (0 remaining) and ankle braces (1 remaining).
 
 # How To Run It
 
