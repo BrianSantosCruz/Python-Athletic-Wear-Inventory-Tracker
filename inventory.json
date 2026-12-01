@@ -1,0 +1,807 @@
+[
+    {
+        "product_name": "Running Shoes (M)",
+        "stock": 60,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Running Shoes (W)",
+        "stock": 15,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 9,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Basketballs",
+        "stock": 55,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 25,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 23,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 22,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 16,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 55,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Athletic Shorts",
+        "stock": 14,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 51,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 55,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 42,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 13,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 45,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 35,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Ankle Braces",
+        "stock": 10,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 9,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Tennis Rackets",
+        "stock": 13,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 21,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 22,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Insulated Hoodies",
+        "stock": 40,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Hand Wraps (Boxing)",
+        "stock": 46,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Balance Boards",
+        "stock": 9,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 43,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 20,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 19,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 25,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 13,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 2,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 10,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Tennis Rackets",
+        "stock": 3,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Insulated Hoodies",
+        "stock": 22,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 21,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Insulated Hoodies",
+        "stock": 25,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 2,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 9,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 19,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Hand Wraps (Boxing)",
+        "stock": 21,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 8,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 5,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Basketballs",
+        "stock": 6,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 21,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 14,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 2,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 16,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 20,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 1,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 23,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 3,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 18,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 6,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 21,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 16,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 13,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Running Shoes (W)",
+        "stock": 1,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 15,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 2,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Balance Boards",
+        "stock": 2,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 19,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 22,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 23,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 13,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 25,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 20,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 12,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 15,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 4,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Running Shoes (W)",
+        "stock": 25,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Basketballs",
+        "stock": 23,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 12,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 14,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 23,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 15,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 8,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 7,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 3,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 21,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 9,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Running Shoes (W)",
+        "stock": 14,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 23,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 18,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 4,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Ankle Braces",
+        "stock": 14,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 14,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Athletic Shorts",
+        "stock": 14,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Insulated Hoodies",
+        "stock": 17,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 10,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 8,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 25,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 8,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 25,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 11,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 5,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Hand Wraps (Boxing)",
+        "stock": 14,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 15,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 14,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 14,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 11,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Balance Boards",
+        "stock": 15,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 13,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 9,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Cleats (Soccer)",
+        "stock": 15,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 13,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 18,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 3,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 5,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Hand Wraps (Boxing)",
+        "stock": 6,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Athletic Shorts",
+        "stock": 1,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 23,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 23,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 22,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 18,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 5,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Tennis Rackets",
+        "stock": 8,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 15,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 9,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 7,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 14,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Athletic Shorts",
+        "stock": 23,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 19,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 8,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 16,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Soccer Balls",
+        "stock": 4,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 12,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 23,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 2,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 1,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Tennis Rackets",
+        "stock": 16,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 2,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 3,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Athletic Shorts",
+        "stock": 8,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 20,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cooling Towels",
+        "stock": 7,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (M)",
+        "stock": 3,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 15,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Running Shoes (W)",
+        "stock": 23,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 7,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 6,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Knee Sleeves",
+        "stock": 24,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 23,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Balance Boards",
+        "stock": 9,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Tennis Rackets",
+        "stock": 25,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Dri-Fit T-Shirts (W)",
+        "stock": 19,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Foam Rollers",
+        "stock": 4,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 23,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 13,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 11,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Resistance Bands",
+        "stock": 5,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Basketballs",
+        "stock": 21,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Cleats (Football)",
+        "stock": 4,
+        "category": "Footwear"
+    },
+    {
+        "product_name": "Weightlifting Gloves",
+        "stock": 18,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Yoga Mats",
+        "stock": 14,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Ankle Braces",
+        "stock": 1,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Jump Ropes",
+        "stock": 25,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 15,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Sports Headbands",
+        "stock": 11,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Swim Goggles",
+        "stock": 3,
+        "category": "Equipment"
+    },
+    {
+        "product_name": "Gym Duffel Bags",
+        "stock": 10,
+        "category": "Accessories"
+    },
+    {
+        "product_name": "Compression Socks",
+        "stock": 14,
+        "category": "Apparel"
+    },
+    {
+        "product_name": "Water Bottles 32oz",
+        "stock": 20,
+        "category": "Accessories"
+    }
+]

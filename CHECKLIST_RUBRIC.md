@@ -12,26 +12,26 @@ This file has four parts:
 The minimum for a complete, passing project. It's the same list as the
 MVP checklist in the LMS.
 
-- [ ] **Scenario chosen** from `PROJECT_OVERVIEW.md`, **with the other 3 data
+- [x] **Scenario chosen** from `PROJECT_OVERVIEW.md`, **with the other 3 data
   files deleted**.
-- [ ] **Assumptions written down** (Question, Assumption, Risk) in
+- [x] **Assumptions written down** (Question, Assumption, Risk) in
   `REFLECTION.md`, including what counts as low stock.
-- [ ] **Your own class**, with attributes that fit your stakeholder's
+- [x] **Your own class**, with attributes that fit your stakeholder's
   need, used throughout (no separate lists or dicts holding the same
   data).
-- [ ] **At least 2 standalone functions** (not methods) with clear
+- [x] **At least 2 standalone functions** (not methods) with clear
   parameters and a `return`. `print_summary` is the only exception.
-- [ ] **Batch processing:** a loop applies the `ADD`, `REMOVE`, and
+- [x] **Batch processing:** a loop applies the `ADD`, `REMOVE`, and
   `SEARCH` lines from your data file.
-- [ ] **At least 3 different types of edge case** handled without
+- [x] **At least 3 different types of edge case** handled without
   crashing. Each one is skipped with a specific printed reason or fixed on
   purpose.
-- [ ] **At least one `try`/`except`** for a quantity that isn't a number.
-- [ ] **`find_item`** uses a linear scan or a dict lookup.
-- [ ] **`print_summary`** prints every item and a separate low-stock list.
-- [ ] **`export_to_json`** writes `inventory.json` and is called by your
+- [x] **At least one `try`/`except`** for a quantity that isn't a number.
+- [x] **`find_item`** uses a linear scan or a dict lookup.
+- [x] **`print_summary`** prints every item and a separate low-stock list.
+- [x] **`export_to_json`** writes `inventory.json` and is called by your
   script.
-- [ ] **Docstrings you wrote yourself** on every function and method.
+- [x] **Docstrings you wrote yourself** on every function and method.
 - [ ] **`REFLECTION.md` complete:** all six sections.
 - [ ] **Your own `README.md`**, covering:
   - title and one-line summary
@@ -158,28 +158,28 @@ teams plan their work this way. This project is your first sprint.
 
 ### Day 3: Process the real file and handle edge cases
 
-- [ ] `process_transactions` loops over every line in your data file and
+- [x] `process_transactions` loops over every line in your data file and
   updates a collection of your objects. `ADD` creates or restocks an item,
   `REMOVE` lowers its quantity, and `SEARCH` looks one up.
-- [ ] `find_item` finds an item by name with either a linear scan or a
+- [x] `find_item` finds an item by name with either a linear scan or a
   dict lookup. Pick one.
-- [ ] Handle at least **3 different types** of edge case from
+- [x] Handle at least **3 different types** of edge case from
   `data/SOURCE.md`. Each one either skips the line with a specific printed
   reason or fixes it on purpose. The script must not crash.
   - Common mistake: letting one bad line crash the whole script. Run the
     full file, not just the lines that work.
   - Common mistake: keeping item data in separate lists instead of using
     your class.
-- [ ] Commit: `git commit -m "process real batch file, handle edge cases"`.
-- [ ] Push. By the end of Day 3 you should have at least 3 commits on
+- [x] Commit: `git commit -m "process real batch file, handle edge cases"`.
+- [x] Push. By the end of Day 3 you should have at least 3 commits on
   GitHub.
 
 ### Day 4: Finish, reflect, write your README
 
-- [ ] `print_summary` prints every item and then a separate low-stock
+- [x] `print_summary` prints every item and then a separate low-stock
   list.
-- [ ] `export_to_json` writes `inventory.json`, and your script calls it.
-- [ ] Optional: check your results with `tools/search.html`. This is a
+- [x] `export_to_json` writes `inventory.json`, and your script calls it.
+- [x] Optional: check your results with `tools/search.html`. This is a
   small web page (given code) that reads your `inventory.json` and filters
   your items as you type. To open it, run `python3 -m http.server` in your
   repo's top folder, then go to `http://localhost:8000/tools/search.html`
