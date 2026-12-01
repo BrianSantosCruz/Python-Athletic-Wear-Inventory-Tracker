@@ -194,9 +194,9 @@ teams plan their work this way. This project is your first sprint.
 - [x] **Delete every Instructions (delete before your final push) block
   and every `_TODO_` in `REFLECTION.md`.** Keep the `##` headings and
   your own answers.
-- [ ] Clean up: no leftover `TODO` comments, placeholder docstrings, debug
+- [x] Clean up: no leftover `TODO` comments, placeholder docstrings, debug
   `print()` lines, or unused variables.
-- [ ] Replace the text of `README.md` with your own project README. Write
+- [x] Replace the text of `README.md` with your own project README. Write
   it for an employer who has never seen this assignment and will skim it
   in under a minute:
   - **Title and one-line summary:** what you built and for whom.
@@ -211,12 +211,12 @@ teams plan their work this way. This project is your first sprint.
   - **How to run it:** the exact command.
   - **Reflection:** 2 or 3 bullets on what you learned and what you'd
     improve next. Link to `analysis/REFLECTION.md` for the full version.
-- [ ] **Delete `CHECKLIST_RUBRIC.md` (this file) and `PROJECT_OVERVIEW.md`.** They're school-facing, not
+- [x] **Delete `CHECKLIST_RUBRIC.md` (this file) and `PROJECT_OVERVIEW.md`.** They're school-facing, not
   employer-facing, and stay available in the LMS.
-- [ ] **Rename the `starter` folder to `analysis`** with
+- [x] **Rename the `starter` folder to `analysis`** with
   `git mv starter analysis`. Then run `python3 analysis/inventory.py` once
   to confirm it still works.
-- [ ] Final push. Open your repo in a private browser window to confirm
+- [x] Final push. Open your repo in a private browser window to confirm
   it's public.
 
 ### Day 5: Share-out
