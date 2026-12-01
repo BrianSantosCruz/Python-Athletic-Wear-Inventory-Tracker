@@ -19,11 +19,6 @@ class AthleticWear:
             return False
         pass
 
-#item1 = AthleticWear("Running Shoes (M)", 48, "Footwear")
-#item2 = AthleticWear("Yoga Mats", 9, "Equipment")
-#item1.stock = 40
-#print(item1.stock, item2.stock)
-
 def read_batch_file(filepath):
     """Opens the batch file and returns its lines unchanged as a list of raw strings."""
     with open(filepath, "r", encoding="utf-8") as file:
