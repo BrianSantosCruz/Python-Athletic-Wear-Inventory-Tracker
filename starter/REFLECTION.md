@@ -15,73 +15,34 @@
 
 ## The 3+ edge cases you found and handled
 
-> **Instructions (delete before your final push):** for each one, give
-> the exact line from your data file, what was wrong with it, and what
-> your code does about it. Say whether it skips the line or fixes it. See
-> `data/SOURCE.md` for the full list of edge-case types. You need at
-> least 3 different types.
 
-1. _TODO_
-2. _TODO_
-3. _TODO_
+1. Line 25 had no text at all. My code skips the line and prints out that it is blank/invalid.
+2. Line 64 uses periods instead of commas, so Python can't separate it into three parts. My code skips it and says formatting is invalid.
+3. Line 142 wants to remove 15 swim goggles when we only have 3. My code skips it and says that there's not enough swim goggles in stock.
 
 ## Function scope
 
-> **Instructions (delete before your final push):** in your own words,
-> why doesn't a variable created inside one of your functions change a
-> variable with the same name somewhere else in the script? What would
-> break if every variable were visible everywhere?
 
-_TODO_
+A variable created inside a function doesn't change a variable with the same name in a different one because variables created inside a function only exist inside of its respective function. So many different functions would break, specifically ones used in my code such as x. They would be overwritten constantly by others.
 
 ## Search complexity: linear scan vs. dict lookup
 
-> **Instructions (delete before your final push):** which data structure
-> holds your items (a list, a dict keyed by name, or something else)? How
-> does `find_item` look an item up by name? Label your `find_item`'s time
-> complexity: O(n) for a linear scan, or O(1) on average for a dict
-> lookup. Then explain, using your own code, what happens to
-> `find_item`'s runtime if the inventory grows from about 25 items to
-> 10,000.
 
-_TODO_
+My items are stored in a **list** (items = []) and find_item looks through the data file one object at a time until the target is found. This is O(n), because it is a linear scan that searches one by one. If the inventory were to grow that large, find_item would check up to 400 times as many objects and it would be very much slower.
 
 ## AI-assisted edge-case discovery
 
-> **Instructions (delete before your final push):** your data file has
-> more edge cases than the 3 you need, and real business data has
-> problems nobody planted on purpose. In 1-2 sentences each: what prompt
-> would you give an AI assistant to help you think of more kinds of bad
-> or unexpected input than you found by hand? How would you check its
-> suggestions before trusting them? Name a specific check, not "I'd be
-> careful."
 
-_TODO_
+I would give the AI a prompt about finding different edge cases based on the formatting provided. I would check its suggestions by clicking any available links that display trusted websites that confirm the code is trustworthy, and I could also test these faulty lines separately in a smaller, made-up datafile.
 
 ## One real AI prompt, checked
 
-> **Instructions (delete before your final push):** paste one prompt you
-> actually used with an AI during this sprint, word for word, in the box
-> below. Then fill in the four lines under it:
->
-> - **Technique:** which technique(s) it uses (Task / Context / Evidence /
->   Output, one-shot, XML tags, plan mode, tests and edge cases), and
->   where each one shows up in the prompt.
-> - **What came back:** the AI's answer, trimmed but not reworded.
-> - **How I checked it:** one concrete check you ran yourself: a case you
->   worked by hand, a test you wrote, or re-running your code on your
->   data file.
-> - **What the check showed:** was the answer right, partly right, or
->   wrong? What did you keep, change or throw out?
->
-> Didn't use AI? Write the prompt you would have used, label it "not
-> sent", and run the same check on your own code instead.
 
 ```text
-(paste your prompt here)
+can you explain to me how we can deal with the edge case of a blank line with no data in it? don't provide code, simply explain what can be done.
 ```
 
-- **Technique:** _TODO_
-- **What came back:** _TODO_
-- **How I checked it:** _TODO_
-- **What the check showed:** _TODO_
+- **Technique:** Task, context, and output. The prompt gives a clear task of explaining, the context of the edge case, and a request for an output that explains.
+- **What came back:** "To handle a blank line without crashing, first strip away any hidden spaces or newline characters from the ends of the line. Next, check if the cleaned text is completely empty before trying to split it by commas or read any command words—if it is empty, return a signal (like `None`) so the main loop knows to skip that line, print a message explaining why it was skipped, and move on to the next line."
+- **How I checked it:** I checked what my code did when it hit Line 25, and how it responded to the empty line.
+- **What the check showed:** The explanation helped me figure out what to do, and the code worked for Line 25. It eventually ended up working for the other blank lines in the datafile.
