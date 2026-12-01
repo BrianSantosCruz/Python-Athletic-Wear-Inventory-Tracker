@@ -184,14 +184,14 @@ teams plan their work this way. This project is your first sprint.
   your items as you type. To open it, run `python3 -m http.server` in your
   repo's top folder, then go to `http://localhost:8000/tools/search.html`
   in your browser. Press `Control+C` in Terminal to stop the server.
-- [ ] Fill in every section of `REFLECTION.md`: assumptions, edge cases,
+- [x] Fill in every section of `REFLECTION.md`: assumptions, edge cases,
   function scope, Big-O, AI-assisted edge-case discovery, and one real AI
   prompt, checked.
   - Common mistake: a Big-O answer copied from a textbook that doesn't
     mention your own `find_item`.
   - Common mistake: an AI answer with no specific way to check what the AI
     suggests.
-- [ ] **Delete every Instructions (delete before your final push) block
+- [x] **Delete every Instructions (delete before your final push) block
   and every `_TODO_` in `REFLECTION.md`.** Keep the `##` headings and
   your own answers.
 - [ ] Clean up: no leftover `TODO` comments, placeholder docstrings, debug

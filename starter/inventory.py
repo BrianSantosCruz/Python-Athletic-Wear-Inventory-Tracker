@@ -1,14 +1,3 @@
-"""
-Command-line inventory tracker -- you choose the scenario.
-
-See ../PROJECT_OVERVIEW.md to pick your stakeholder and data file. Design your own
-class for one inventory item, based on what *your* stakeholder needs.
-There's no single right set of attributes, and that's on purpose.
-
-Run it from your repo's top folder (not from inside this folder):
-    python3 starter/inventory.py
-Before your final push you'll rename this folder to analysis/.
-"""
 import json
 
 
@@ -20,8 +9,6 @@ class AthleticWear:
         self.product_name = product_name
         self.stock = stock
         self.category = category
-        # TODO: add your own parameters (self, plus each attribute you're
-        # tracking) and store each one as self.whatever = whatever.
         pass
 
     def is_low_stock(self):
@@ -29,9 +16,7 @@ class AthleticWear:
         if self.stock < 10:
             return True
         else:
-            return False      # TODO: return True or False. Your stakeholder didn't say what
-        # "low" means, so decide, and write down the assumption in
-        # REFLECTION.md's "Assumptions" section.
+            return False
         pass
 
 #item1 = AthleticWear("Running Shoes (M)", 48, "Footwear")
@@ -43,7 +28,7 @@ def read_batch_file(filepath):
     """Opens the batch file and returns its lines unchanged as a list of raw strings."""
     with open(filepath, "r", encoding="utf-8") as file:
         lines = file.readlines()
-        return lines    # TODO: implement
+        return lines
     pass
 
 
@@ -99,12 +84,6 @@ def validate_line(line):
         return ("SEARCH", name)
     else:
         return None
-
-
-    # TODO: implement. One choice worth making on purpose: a quantity can
-    # be present but not a number ("five"). Wrap int(quantity) in a
-    # try/except ValueError. That asks Python "did this work?" instead
-    # of trying to predict every way it could fail.
     pass
 
 
@@ -146,16 +125,11 @@ def process_transactions(lines):
                     print(f"Search result: '{name}' was not found in inventory.")
 
     return items
-    # TODO: implement. Loop over the lines, apply each valid one to your
-    # collection of items, and print a specific message for each line
-    # you skip. Return the collection at the end. The full inventory
-    # printout is print_summary's job, not this function's.
     pass
 
 
 def find_item(items, name):
     """Search inventory for an item that matches the name provided."""
-    # TODO: implement
     target = name.strip().lower()
     for x in items:
         if x.product_name.strip().lower() == target:
@@ -176,7 +150,6 @@ def export_to_json(items, filepath="inventory.json"):
         inventory_data.append(item_dict)
     with open(filepath, "w", encoding="utf-8") as file:
         json.dump(inventory_data, file, indent=4)
-    # TODO: implement
     pass
 
 
@@ -196,12 +169,9 @@ def print_summary(items):
             low_stock = True
     if not low_stock:
         print("No low stock items.")
-    # TODO: implement. This one only prints, so it doesn't need to return
-    # anything.
     pass
 
 
-# TODO: point this at the data file for the scenario you chose.
 lines = read_batch_file("data/athletic_transactions.txt")
 items = process_transactions(lines)
 print_summary(items)
