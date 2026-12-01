@@ -21,9 +21,9 @@ My **AthleticWear** class stored the attributes **product_name**, **stock**, and
 # How To Run It
 
 In order to run the application, use this:
-'''
+```
 python3 analysis/inventory.py
-'''
+```
 
 # Reflection
 - I learned that in datafiles, there are many more edge-cases present, and analyzing the datafile before the project is a lot more important than I had thought.
