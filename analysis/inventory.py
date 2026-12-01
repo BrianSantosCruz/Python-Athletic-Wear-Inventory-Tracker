@@ -129,7 +129,7 @@ def find_item(items, name):
     for x in items:
         if x.product_name.strip().lower() == target:
             return x
-        return None
+    return None
     pass
 
 
