@@ -1,118 +1,30 @@
-# Programming Fundamentals Project: Inventory Tracker
+# Athletic Wear Inventory Tracker
 
-**Replace this README before submitting your final project with:**
+This is an inventory tracker made for a manager and their sporting goods store.
 
-- **Title and one-line summary:** what you built and for whom.
-- **Business scenario:** your stakeholder, their problem, and why it
-  matters.
-- **What it does:** what your script does with the transaction file.
-- **Findings:** what your real run showed, such as how many lines were
-  skipped and why, and which items are low on stock.
-- **Key decisions:** your class attributes and why, your main assumption,
-  and your search approach with its Big-O.
-- **How to run it:** the exact command.
-- **Reflection:** 2-3 bullets on what you learned and what you'd improve,
-  linking to `analysis/REFLECTION.md`.
+# Business Scenario
 
-Write it for an employer who has never seen this assignment.
+Hello, Jordan. This is the finalized application for the sporting goods store's inventory. It allows for you to check what products are in stock, if the quantity of the product is low, and the category it falls under. It is made to be efficient for you to check when someone is at the counter and you need the answer immediately. With this application, you don't have to search throughout the inventory and delay a customer's purchase. Instead, the application will do it for you and ensure that business will maintain efficient and reliable for you and customers alike.
 
----
+# What It Does
 
-## Setup
+The script of this application reads the transaction file line by line, and satisfies the ADD, DELETE, and SEARCH requests. It also provides a summary of what is currently available and what is running low throughout the entire file.
 
-### 1. Start in a new folder
+# Findings
 
-Work in a folder that is **not** inside an existing git repo. Check with:
+My test runs showed that there were a total of 160 lines skipped. 9 were skipped due to blank lines (no data in a line), invalid formatting (such as periods to split data instead of commas), and invalid quantities (such as text instead of numbers). The other 151 lines that were skipped were because a REMOVE command attempted to get rid of a product that was not found in the inventory. Any product with less than 10 available were listed as low in stock, such as yoga mats (9 remaining), soccer balls (2 remaining), and basketballs (6 remaining).
 
-```bash
-git status
-```
+# Key Decisions
 
-You want to see `fatal: not a git repository`. If you see a branch name
-instead, `cd` somewhere else first, such as a new `marcy-projects` folder.
+My **AthleticWear** class stored the attributes **product_name**, **stock**, and **category**. These three were selected because they satisfy your request - they provide basic information that is needed at the cash register - the name of the product, the amount that is available, and the category that it is stored under to make labeling easier. My main assumption was that low stock is under 10 products. I stored AthleticWear objects in a Python list, and the **find_item** goes through each item one by one (linear scan) with **O(n)**.
 
-### 2. Use the template, not Fork
+# How To Run It
 
-On this repo's GitHub page, click **"Use this template" → "Create a new
-repository."** Don't click **Fork**: a fork stays linked to Marcy's repo,
-and this project is yours. Name it something like `inventory-tracker` and
-keep it **public**.
+In order to run the application, use this:
+'''
+python3 starter/inventory.py
+'''
 
-### 3. Clone your new repo
-
-From **your** new repo's page (not the template), copy the HTTPS URL from
-the green **Code** button:
-
-```bash
-git clone <the URL you copied>
-cd <your-repo-name>
-```
-
-### 4. Check `.gitignore`
-
-Your repo already has a `.gitignore`. Confirm it has these lines, or create
-the file with them if it's missing:
-
-```
-.DS_Store
-.vscode/
-__pycache__/
-*.pyc
-.venv/
-venv/
-```
-
-- `.DS_Store`: Mac folder files that have nothing to do with your project.
-- `.vscode/`: your personal VS Code settings.
-- `__pycache__/` and `*.pyc`: files Python generates when it runs your
-  code.
-- `.venv/` and `venv/`: a Python virtual environment, if you make one to
-  install pandas for Above & Beyond.
-
-Don't ignore `inventory.json`. It's your script's output, and it's part of
-your project.
-
-### 5. Put your name on the LICENSE
-
-`LICENSE` is the MIT License, which lets others reuse your code with
-credit. Open it and replace `[YOUR NAME]` with your name, then commit:
-
-```bash
-git add LICENSE
-git commit -m "add my name to LICENSE"
-```
-
-## The project
-
-- Pick your stakeholder in `PROJECT_OVERVIEW.md` **and delete the other 3 data
-  files in `data/`**.
-- Open `CHECKLIST_RUBRIC.md`. The MVP checklist at the top is the
-  minimum to pass (it's also in the LMS), then Above & Beyond, then a
-  day-by-day plan, and the rubric at the bottom.
-- Write your code in `starter/inventory.py` and your reflection in
-  `starter/REFLECTION.md`.
-- Run your script from the repo's **top folder**, not from inside
-  `starter/`, or Python won't find `data/`:
-
-  ```bash
-  python3 starter/inventory.py
-  ```
-
-- Commit as you go, not all at the end.
-
-## Before you submit
-
-Your final repo is for employers, not for school. Before your final push:
-
-- **Delete `CHECKLIST_RUBRIC.md` and `PROJECT_OVERVIEW.md`.** They're school-facing and stay in the LMS.
-- **Delete every Instructions (delete before your final push) block and
-  every `_TODO_` in `starter/REFLECTION.md`.** Keep the headings and your
-  answers.
-- **Rename the `starter` folder to `analysis`:**
-
-  ```bash
-  git mv starter analysis
-  ```
-
-  Then run it with `python3 analysis/inventory.py`.
-- Replace this README with your own, using the sections at the top.
+# Reflection
+- I learned that in datafiles, there are many more edge-cases present, and analyzing the datafile before the project is a lot more important than I had thought.
+- I would try to use O(1) in the future to be more efficient with the way my application scans through the entire datafile. This one was only around 430 lines of data, but real ones will be much bigger.
