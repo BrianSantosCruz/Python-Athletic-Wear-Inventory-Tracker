@@ -22,7 +22,7 @@ My **AthleticWear** class stored the attributes **product_name**, **stock**, and
 
 In order to run the application, use this:
 '''
-python3 starter/inventory.py
+python3 analysis/inventory.py
 '''
 
 # Reflection
