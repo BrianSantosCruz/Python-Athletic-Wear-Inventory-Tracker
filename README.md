@@ -27,4 +27,4 @@ python3 analysis/inventory.py
 
 # Reflection
 - I learned that in datafiles, there are many more edge-cases present, and analyzing the datafile before the project is a lot more important than I had thought.
-- I would try to use O(1) in the future to be more efficient with the way my application scans through the entire datafile. This one was only around 430 lines of data, but real ones will be much bigger.
+- I would try to use O(1) in the future to be more efficient with the way my application scans through the entire datafile. In this application, O(n) goes through and checks every single object in AthleticWear - which was a total of 430 lines in order to find one specific object. However, real datasets will be much bigger and complex. Using O(1) would allow me to potentially speed up the searches, as opposed to the way O(n) goes through every single object.
